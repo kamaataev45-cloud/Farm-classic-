@@ -1,0 +1,6 @@
+{
+  "name": "Ферма 2: Классика",
+  "description": "Мобильная 2D-игра в жанре тайм-менеджер с процедурной графикой, животными, заводами, медведями и грузовиком.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
